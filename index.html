@@ -1,29 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shaikh Constructions</title>
-  <script>
-    // Paste your website link between the quotes when it's ready
-    const SITE = "";
-    if (SITE) location.replace(SITE);
-  </script>
-  <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-           font-family: system-ui, sans-serif; background: #f6f2ea; color: #222; text-align: center; }
-    main { padding: 24px; }
-    h1 { margin-bottom: 8px; }
-    a { display: block; margin: 12px auto; max-width: 260px; padding: 14px;
-        border-radius: 8px; background: #8a5a2b; color: #fff; text-decoration: none; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shaikh Akram, Building Contractor, Amravati</title>
+<meta name="description" content="Bungalow and residential construction in Amravati. 30+ years of experience.">
+<script>
+// Paste your new website link between the quotes to redirect. Leave empty to show this page.
+const SITE = "";
+if (SITE) location.replace(SITE);
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0f0e0c;--panel:#1a1814;--gold:#e8b84a;--text:#f3efe6;--muted:#b9b2a3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--text);font:17px/1.6 Mukta,system-ui,sans-serif;padding-bottom:72px}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15}
+h2{font-size:2rem;color:var(--gold);margin-bottom:20px}
+.hero{min-height:88svh;display:flex;align-items:flex-end;padding:40px 20px;
+  background:linear-gradient(to bottom,rgba(15,14,12,.15) 30%,rgba(15,14,12,.96) 88%),url(1798300115360.png) center 35%/cover}
+.wrap{max-width:1040px;margin:0 auto;width:100%}
+h1{font-size:clamp(2.6rem,9vw,5rem)}
+.role{font-size:1.3rem;color:var(--gold)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;padding:12px 24px;border:1px solid var(--gold);border-radius:4px;color:var(--gold);text-decoration:none;font-weight:600;text-align:center}
+.btn.solid{background:var(--gold);color:var(--black)}
+section{padding:56px 20px}
+.alt{background:var(--panel)}
+.about p{max-width:60ch}
+.services{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px;margin-top:28px}
+.services li{padding:14px 0;border-top:1px solid rgba(232,184,74,.35)}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery button{background:none;border:0;color:var(--muted);font:inherit;text-align:left;cursor:pointer}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:4px;margin-bottom:6px}
+@media(min-width:800px){.gallery{grid-template-columns:repeat(4,1fr)}}
+.gallery+.btns{margin-top:28px}
+.people{list-style:none;max-width:520px;margin-bottom:16px}
+.people a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #3a352b;color:var(--text);text-decoration:none}
+.people b{color:var(--gold)}
+footer{text-align:center;padding:28px 20px;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--black);border-top:1px solid #3a352b}
+.bar .btn{flex:1;padding:9px}
+@media(min-width:800px){.bar{display:none}body{padding-bottom:0}}
+dialog{margin:auto;border:0;background:none;max-width:96vw}
+dialog img{max-width:96vw;max-height:88vh;display:block}
+dialog::backdrop{background:rgba(0,0,0,.92)}
+dialog button{display:block;margin:0 0 8px auto}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Shaikh Constructions</h1>
-    <p>Bungalow building contractor<br>30+ years of experience<br>Amravati, Maharashtra</p>
-    <a href="tel:+919284516967">Call us</a>
-    <a href="https://wa.me/919284516967">WhatsApp us</a>
-  </main>
+<header class="hero">
+  <div class="wrap">
+    <h1>Shaikh Akram</h1>
+    <p class="role">Building Contractor, Amravati</p>
+    <p>30+ years of building bungalows and homes</p>
+    <div class="btns">
+      <a class="btn solid" href="tel:+919730531040">Call now</a>
+      <a class="btn" href="https://wa.me/919730531040">WhatsApp</a>
+      <a class="btn" href="#work">See our projects</a>
+    </div>
+  </div>
+</header>
+
+<section class="about">
+  <div class="wrap">
+    <h2>Your dream home, our expertise</h2>
+    <p>For more than three decades, Shaikh Akram has been building homes in and around Amravati. We offer turnkey solutions, so you have one team to deal with from the first discussion to the day you move in.</p>
+    <ul class="services">
+      <li>Bungalow construction</li>
+      <li>Residential buildings</li>
+      <li>Renovation and remodelling</li>
+      <li>End-to-end construction support</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="work">
+  <div class="wrap">
+    <h2>Our projects</h2>
+    <div class="gallery">
+      <button><img src="1798300115360.png" alt="Corner bungalow, Vithai Sadan">Vithai Sadan</button>
+      <button><img src="1798300103458.png" alt="Dattakrupa Residency apartments" loading="lazy">Dattakrupa Residency</button>
+      <button><img src="1798300202397.png" alt="Single-storey bungalow with terrace" loading="lazy">Bungalow with terrace</button>
+      <button><img src="1798300158027.png" alt="Modern multi-storey home" loading="lazy">Modern multi-storey home</button>
+      <button><img src="1798300107604.png" alt="Completed project" loading="lazy">Completed project</button>
+    </div>
+    <div class="btns"><a class="btn" href="https://www.instagram.com/akram._.contractor/" target="_blank" rel="noopener">See more on Instagram</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Talk to us</h2>
+    <ul class="people">
+      <li><a href="tel:+919730531040"><span>Shaikh Akram</span><b>97305 31040</b></a></li>
+      <li><a href="tel:+919529642741"><span>Shaikh Altamash</span><b>95296 42741</b></a></li>
+      <li><a href="tel:+919284516967"><span>Shaikh Aman</span><b>92845 16967</b></a></li>
+    </ul>
+    <p>Amravati, Maharashtra</p>
+  </div>
+</section>
+
+<footer>Shaikh Akram, Building Contractor</footer>
+<nav class="bar">
+  <a class="btn solid" href="tel:+919730531040">Call</a>
+  <a class="btn" href="https://wa.me/919730531040">WhatsApp</a>
+</nav>
+
+<dialog><form method="dialog"><button class="btn">Close</button></form><img alt=""></dialog>
+<script>
+const d=document.querySelector('dialog'),big=d.querySelector('img');
+document.querySelectorAll('.gallery button').forEach(b=>b.onclick=()=>{
+  const i=b.querySelector('img');big.src=i.src;big.alt=i.alt;d.showModal();
+});
+d.onclick=e=>{if(e.target===d)d.close()};
+</script>
 </body>
 </html>
